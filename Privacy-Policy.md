@@ -1,0 +1,1 @@
+Our privacy policy is very simple: The LendList app does not have permission to communicate with the internet, so no data ever leaves the phone through the app. :)
